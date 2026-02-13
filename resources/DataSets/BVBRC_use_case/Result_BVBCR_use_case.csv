@@ -1,0 +1,11 @@
+Sample_ID_IfH,Levofloxacin_AB,Ceftriaxone_AB,Cefotaxime_AB,Ertapenem_AB,Ciprofloxacin_AB,Aztreonam_AB,Cefazolin_AB,Norfloxacin_AB,Tobramycin_AB,Cefuroxime_AB,Imipenem_AB,Meropenem_AB,Amikacin_AB,Gentamicin_AB,Cefepime_AB,Ampicillin_AB,Trimethoprim_AB,Ceftazidime_AB
+287.1477,R,S,R,R,R,R,R,S,R,R,R,S,S,R,S,R,R,R
+287.1482,R,R,R,R,R,R,R,S,S,R,R,S,S,S,S,R,R,R
+287.8488,R,R,R,R,R,I,R,S,S,R,R,S,S,S,S,R,R,R
+562.42781,R,R,R,S,R,R,R,R,S,R,S,S,S,S,R,R,S,R
+562.96458,S,S,R,R,S,I,R,S,R,R,S,S,S,R,S,R,R,S
+562.96466,S,S,R,S,S,R,R,S,S,R,S,S,S,S,S,R,R,S
+562.97413,S,S,R,S,S,R,R,S,S,R,S,S,S,S,S,S,S,S
+573.28631,R,R,R,R,R,S,I,S,S,I,R,R,S,S,R,R,R,S
+72407.582,R,R,R,R,R,R,R,R,R,R,S,S,S,R,R,R,R,R
+1463164.23,R,R,R,R,R,R,R,R,R,R,S,S,S,S,R,R,R,R

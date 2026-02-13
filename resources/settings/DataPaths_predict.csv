@@ -1,2 +1,4 @@
 DataSetName,PathToCsv,PathToGff
 BVBRC_use_case,resources/DataSets/BVBRC_use_case/BVBCR_use_case.csv,resources/DataSets/BVBRC_use_case/gff_card_401_BVBRC
+
+Dec22-Spe25_100,/local/work/WIN-KID_input/Dec22-Spe25_combined/Dec22-Spe25_100.csv,/local/work/WIN-KID_input/Dec22-Spe25_combined/gff_card

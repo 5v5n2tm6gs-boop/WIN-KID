@@ -25,7 +25,7 @@ from kmers import train_word2vec_model_streaming, encode_all_samples, load_w2v_m
 simplefilter(action="ignore", category=pd.errors.PerformanceWarning)
 
 GFF_DIR = "resources/genotype"
-MIN_SAMPLES_PER_ORG = 70
+MIN_SAMPLES_PER_ORG = 10
 
 logger = logging.getLogger(__name__)
 
